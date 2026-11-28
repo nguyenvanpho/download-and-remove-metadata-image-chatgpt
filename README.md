@@ -17,10 +17,10 @@ Metadata bị xoá: EXIF, XMP, IPTC, C2PA / Content Credentials, text chunk PNG�
 
 ## Plugin xoá metadata cho ChatGPT / Codex
 
-Phần xoá metadata có bản plugin độc lập: [**PDZ Image Metadata**](plugins/pdz-image-metadata/README.md).
-Cài từ GitHub marketplace hoặc nhập ZIP bằng Plugin Creator trong ChatGPT Work
-có thực thi Python. Plugin nhận ảnh đính kèm, xoá metadata và trả ảnh/ZIP đã xử lý.
-Mã nguồn, hướng dẫn cài và script dòng lệnh đều nằm trong thư mục plugin.
+Plugin được phát triển trong repo riêng:
+[**PDZ Remove Image Metadata**](https://github.com/nguyenvanpho/pdz-remove-image-metadata).
+Mã nguồn, hướng dẫn cài và ZIP phát hành đều nằm trong repo đó. Plugin nhận ảnh
+đính kèm, xoá metadata và trả ảnh/ZIP trong ChatGPT Work / Codex có thực thi Python.
 
 ## Tải bản dùng ngay
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## Plugin PDZ Remove Image Metadata v1.0.1
+- Chuyển toàn bộ mã plugin, kiểm thử và workflow phát hành sang
+  [repo riêng](https://github.com/nguyenvanpho/pdz-remove-image-metadata).
+- Marketplace của repo desktop dẫn đến nguồn plugin mới.
+
 ## Plugin PDZ Image Metadata v1.0.0
 - Tách workflow xoá metadata thành plugin độc lập gồm skill và script Python/Pillow.
 - Hỗ trợ ảnh đính kèm, batch, xuất PNG/JPEG/WebP, áp dụng EXIF orientation và gom ZIP.

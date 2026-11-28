@@ -5,10 +5,11 @@
   },
   "plugins": [
     {
-      "name": "pdz-image-metadata",
+      "name": "pdz-remove-image-metadata",
       "source": {
-        "source": "local",
-        "path": "./plugins/pdz-image-metadata"
+        "source": "url",
+        "url": "https://github.com/nguyenvanpho/pdz-remove-image-metadata.git",
+        "ref": "main"
       },
       "policy": {
         "installation": "AVAILABLE",
