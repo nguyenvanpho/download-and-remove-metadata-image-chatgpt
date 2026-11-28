@@ -1,0 +1,20 @@
+{
+  "name": "pdz-tools",
+  "interface": {
+    "displayName": "PDZ Tools"
+  },
+  "plugins": [
+    {
+      "name": "pdz-image-metadata",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pdz-image-metadata"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
